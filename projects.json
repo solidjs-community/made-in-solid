@@ -315,5 +315,11 @@
 		"link": "https://miskibin.github.io/synkopa/",
 		"repo": "https://github.com/miskibin/synkopa",
 		"desc": "Open-source desktop DAW with an FL Studio-style workflow"
+	},
+	{
+		"name": "maplibre-solidjs",
+		"link": "https://benjaminlucier.github.io/maplibre-solidjs/",
+		"repo": "https://github.com/BenjaminLucier/maplibre-solidjs",
+		"desc": "SolidJS 2 components for MapLibre GL JS: declarative maps, sources, layers, markers and popups."
 	}
 ]
