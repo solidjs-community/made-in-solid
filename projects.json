@@ -315,5 +315,11 @@
 		"link": "https://miskibin.github.io/synkopa/",
 		"repo": "https://github.com/miskibin/synkopa",
 		"desc": "Open-source desktop DAW with an FL Studio-style workflow"
+	},
+	{
+		"name": "plan.video",
+		"link": "https://plan.video",
+		"repo": "https://github.com/plan-video/plan-video",
+		"desc": "Open-source social media scheduler with a video editor built in, posting to YouTube, TikTok, Instagram, X and more"
 	}
 ]
